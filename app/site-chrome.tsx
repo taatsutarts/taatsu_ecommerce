@@ -44,31 +44,15 @@ export function SiteHeader() {
 export function SiteFooter() {
   return (
     <footer>
-      <div className="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-10 sm:flex-row sm:items-center sm:justify-between">
-        <Image
-          src="/taatsu-logo.png"
-          alt="Taatsu"
-          width={973}
-          height={256}
-          className="h-8 w-auto"
-        />
-        <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
-          <a href={`tel:${brand.phone}`} className="hover:text-brand">
-            {brand.phoneDisplay}
-          </a>
-          <a href={`mailto:${brand.email}`} className="hover:text-brand">
-            {brand.email}
-          </a>
+      <div className="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+        <p>© Taatsu Tarts</p>
+        <div className="flex flex-wrap gap-x-6 gap-y-2">
           {brand.instagram && (
-            <a href={brand.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-brand">
+            <a href={brand.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-ink">
               Instagram
             </a>
           )}
-          <a href={brand.franchiseForm} target="_blank" rel="noopener noreferrer" className="hover:text-brand">
-            Franchise enquiry
-          </a>
         </div>
-        <p className="text-xs text-muted">© Taatsu Tarts</p>
       </div>
     </footer>
   );

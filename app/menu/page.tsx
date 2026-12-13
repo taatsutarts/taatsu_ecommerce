@@ -53,14 +53,14 @@ export default function MenuPage() {
           <h2 className="text-xl font-bold">Ordering in bulk or for an event?</h2>
           <p className="text-muted">Call us and we&apos;ll put together a box.</p>
         </div>
-        <div className="flex gap-3">
+        <div className="flex w-full gap-3 sm:w-auto">
           <a
             href={`tel:${brand.phone}`}
-            className="rounded-full bg-brand px-5 py-3 text-sm font-semibold text-white hover:bg-brand-dark"
+            className="flex-1 whitespace-nowrap rounded-full bg-brand px-5 py-3 text-center text-sm font-semibold text-white hover:bg-brand-dark sm:flex-none"
           >
-            Call {brand.phoneDisplay}
+            Call us
           </a>
-          <Link href="/#stores" className="rounded-full bg-ink/5 px-5 py-3 text-sm font-semibold hover:bg-ink/10 hover:text-brand">
+          <Link href="/#stores" className="flex-1 whitespace-nowrap rounded-full bg-ink/5 px-5 py-3 text-center text-sm font-semibold hover:bg-ink/10 hover:text-brand sm:flex-none">
             Find a store
           </Link>
         </div>
