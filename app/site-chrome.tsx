@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { brand } from "./data";
+import { MobileNav } from "./mobile-nav";
 
 const nav = [
   { href: "/#stores", label: "Stores" },
@@ -17,8 +18,8 @@ export function SiteHeader() {
           <Image
             src="/taatsu-logo.png"
             alt="Taatsu, Japanese Baked Tarts"
-            width={973}
-            height={256}
+            width={600}
+            height={158}
             className="h-10 w-auto sm:h-11"
             loading="eager"
           />
@@ -30,12 +31,7 @@ export function SiteHeader() {
             </Link>
           ))}
         </nav>
-        <Link
-          href="/menu"
-          className="rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white hover:bg-brand-dark sm:hidden"
-        >
-          Menu
-        </Link>
+        <MobileNav links={nav} />
       </div>
     </header>
   );

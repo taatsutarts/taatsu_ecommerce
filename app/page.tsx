@@ -78,11 +78,10 @@ export default function Home() {
       {/* Hero */}
       <section className="mx-auto grid max-w-6xl items-center gap-10 px-5 pb-8 pt-10 sm:pb-10 sm:pt-12 md:grid-cols-2">
         <div>
-          <Eyebrow>Japanese baked tarts</Eyebrow>
-          <h1 className="mt-3 text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-6xl">
+          <h1 className="text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-6xl">
             Crumbly shell.
             <br />
-            <span className="text-brand">Creamy centre.</span>
+            Creamy centre.
           </h1>
           <p className="mt-5 max-w-md text-lg text-muted">
             Freshly baked tarts in classic, easy-to-love flavours like salted caramel, plus seasonal specials made with
@@ -98,11 +97,11 @@ export default function Home() {
           </div>
         </div>
         <div className="grid grid-cols-2 gap-4">
-          <div className="relative aspect-[4/5] overflow-hidden rounded-3xl">
-            <Image src="/menu/salted-caramel.jpg" alt="Salted caramel tart" fill sizes="(min-width: 768px) 25vw, 50vw" className="object-cover" preload fetchPriority="high" />
+          <div className="relative aspect-square overflow-hidden rounded-3xl">
+            <Image src="/menu/salted-caramel.jpg" alt="Salted caramel tart" fill sizes="(min-width: 768px) 25vw, 50vw" className="object-cover object-[96%_50%]" preload fetchPriority="high" />
           </div>
-          <div className="mt-10 relative aspect-[4/5] overflow-hidden rounded-3xl">
-            <Image src="/menu/blueberry.jpg" alt="Blueberry cheesecake tarts" fill sizes="(min-width: 768px) 25vw, 50vw" className="object-cover" loading="eager" />
+          <div className="mt-10 relative aspect-square overflow-hidden rounded-3xl">
+            <Image src="/menu/blueberry.jpg" alt="Blueberry cheesecake tarts" fill sizes="(min-width: 768px) 25vw, 50vw" className="object-cover object-[94%_50%]" loading="eager" />
           </div>
         </div>
       </section>
@@ -117,7 +116,7 @@ export default function Home() {
           ].map(([value, label]) => (
             <div key={label} className="flex flex-col px-2">
               <dt className="order-2 text-xs font-semibold uppercase tracking-wider text-muted sm:text-sm">{label}</dt>
-              <dd className="text-3xl font-extrabold text-brand sm:text-5xl">{value}</dd>
+              <dd className="text-3xl font-extrabold sm:text-5xl">{value}</dd>
             </div>
           ))}
         </dl>
