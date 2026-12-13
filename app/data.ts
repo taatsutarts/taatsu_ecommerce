@@ -25,7 +25,7 @@ export const stores: Store[] = [
     address: "Shop No 2, House No 49, Chapel Road, Bandra (W), Mumbai, Maharashtra 400050",
     landmark: "Opp. Matiwala House",
     howToReach: "Nearest station: Bandra (Western line), then a short auto ride.",
-    hours: "",
+    hours: "Open daily, 10 am – 12 midnight",
     phone: "+919326615173",
     phoneDisplay: "+91 93266 15173",
     mapsUrl: "https://maps.app.goo.gl/25w5bcCDrTViUTGVA",
@@ -37,7 +37,7 @@ export const stores: Store[] = [
       "Shop A-5, Ground Floor, Vora Bhavan, Plot No 467A, Dr Babasaheb Ambedkar Road, Kings Circle, Matunga, Mumbai",
     landmark: "",
     howToReach: "Nearest station: King's Circle (Harbour line), a short walk away.",
-    hours: "",
+    hours: "Open daily, 10 am – 12 midnight",
     phone: "+919653108036",
     phoneDisplay: "+91 96531 08036",
     mapsUrl: "https://maps.app.goo.gl/n4rKGJLZN3SX1u7F6",
@@ -48,7 +48,7 @@ export const stores: Store[] = [
     address: "Krishna Vasant Sagar, #65, Thakur Village, Kandivali East, Mumbai, Maharashtra 400101",
     landmark: "Near Thakur Cinema",
     howToReach: "Nearest station: Kandivali (Western line), then an auto to Thakur Village.",
-    hours: "",
+    hours: "Open daily, 10 am – 12 midnight",
     phone: "+918850898264",
     phoneDisplay: "+91 88508 98264",
     mapsUrl: "https://maps.app.goo.gl/zP9eN2Q9nEx8tXPR9",
@@ -277,7 +277,7 @@ export const menuSections: MenuSection[] = [
   {
     id: "beverages",
     title: "Beverages",
-    note: "350 ml. Available at our stores only.",
+    note: "350 ml. Made at our stores, so order them in store or from one of our stores on the delivery apps.",
     items: [
       {
         name: "Vietnamese Cold Brew",
@@ -310,3 +310,34 @@ export const menuSections: MenuSection[] = [
 export const allTarts = menuSections
   .filter((s) => ["tarts", "seasonal", "savoury"].includes(s.id))
   .flatMap((s) => s.items);
+
+export const faqs: { q: string; a: string }[] = [
+  {
+    q: "Do you deliver?",
+    a: "Yes. Order on Swiggy, Zomato or Ownly and we'll deliver from the closest of our 15 outlets across Mumbai, Thane and Pune.",
+  },
+  {
+    q: "Are your tarts eggless and vegetarian?",
+    a: "Yes, all our tarts are eggless and vegetarian.",
+  },
+  {
+    q: "Can I get beverages delivered?",
+    a: "Yes. Beverages are made at our three stores (Bandra, Matunga and Kandivali), so order them from one of those stores on the delivery app.",
+  },
+  {
+    q: "What are your store timings?",
+    a: "All three stores are open every day from 10 am to 12 midnight.",
+  },
+  {
+    q: "Do you have savoury tarts?",
+    a: "Yes. Jalapeño Cheddar is available at all outlets, and Mushroom Cheesecake at our stores.",
+  },
+  {
+    q: "How long do the tarts stay fresh?",
+    a: "Up to 48 hours when kept in the refrigerator. To reheat, use an oven only.",
+  },
+  {
+    q: "Can I order in bulk or for an event?",
+    a: "Yes. Call or WhatsApp us and we'll put together a box for you.",
+  },
+];

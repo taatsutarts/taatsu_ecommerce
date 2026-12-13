@@ -3,6 +3,7 @@ import Link from "next/link";
 import {
   brand,
   deliveryOutlets,
+  faqs,
   outletCount,
   allTarts,
   deliveryApps,
@@ -279,6 +280,25 @@ export default function Home() {
               <h3 className="mt-4 text-lg font-bold">{c.title}</h3>
               <p className="mt-1 text-sm text-muted">{c.text}</p>
             </div>
+          ))}
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section id="faq" className="mx-auto max-w-3xl scroll-mt-28 px-5 py-10 sm:py-12">
+        <Eyebrow>FAQ</Eyebrow>
+        <h2 className="mt-2 text-3xl font-extrabold tracking-tight sm:text-4xl">Good to know</h2>
+        <div className="mt-8 space-y-3">
+          {faqs.map((f) => (
+            <details key={f.q} className="group rounded-2xl bg-white px-5 py-4 shadow-sm">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold [&::-webkit-details-marker]:hidden">
+                {f.q}
+                <span className="text-xl leading-none text-muted transition-transform group-open:rotate-45" aria-hidden="true">
+                  +
+                </span>
+              </summary>
+              <p className="mt-3 text-sm leading-relaxed text-muted">{f.a}</p>
+            </details>
           ))}
         </div>
       </section>
